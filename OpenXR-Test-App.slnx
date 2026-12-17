@@ -1,0 +1,13 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Framework/">
+    <Project Path="OpenXR-MixedReality/shared/gltf/Gltf_win32.vcxproj" Id="6a3225a3-0750-47b7-8004-80ca543f8b8b" />
+    <Project Path="OpenXR-MixedReality/shared/pbr/pbr_win32.vcxproj" Id="2b7688f8-9ae6-4a67-809b-1bac82094f21" />
+    <Project Path="OpenXR-MixedReality/shared/SampleShared/SampleShared_win32.vcxproj" Id="269c12fa-e68d-470b-a734-4701034306bd" />
+    <Project Path="OpenXR-MixedReality/shared/XrSceneLib/XrSceneLib_win32.vcxproj" Id="a758af22-f54f-4c74-bf85-05a377b5892e" />
+  </Folder>
+  <Project Path="OpenXR-MixedReality/samples/SampleSceneWin32/SampleSceneWin32.vcxproj" Id="4d888630-45db-4caa-8aaa-3c4ce33f90ab" />
+</Solution>

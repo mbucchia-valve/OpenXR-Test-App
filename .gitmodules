@@ -1,0 +1,6 @@
+[submodule "OpenXR-MixedReality"]
+	path = OpenXR-MixedReality
+	url = https://github.com/mbucchia/OpenXR-MixedReality.git
+[submodule "OpenXR-SDK"]
+	path = OpenXR-SDK
+	url = https://github.com/KhronosGroup/OpenXR-SDK.git
